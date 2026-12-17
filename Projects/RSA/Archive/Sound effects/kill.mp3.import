@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dufaw2boxr3r6"
+path="res://.godot/imported/kill.mp3-d360734519c0be771b0204a0a005e746.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Sound effects/kill.mp3"
+dest_files=["res://.godot/imported/kill.mp3-d360734519c0be771b0204a0a005e746.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://lsgtkkarboia"
+path="res://.godot/imported/mi_explosion_03_hpx.mp3-ec4cbc8a4e43de157c26d5b9cf3fb1b7.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Sound effects/mi_explosion_03_hpx.mp3"
+dest_files=["res://.godot/imported/mi_explosion_03_hpx.mp3-ec4cbc8a4e43de157c26d5b9cf3fb1b7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bv66cncpygsiy"
+path="res://.godot/imported/Die Beginne von Pyley und Finlay . Grassland Theme .mp3-18db8192a72332cd716fa20b8365183f.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Pyleys Adventures 1/grassland/Die Beginne von Pyley und Finlay . Grassland Theme .mp3"
+dest_files=["res://.godot/imported/Die Beginne von Pyley und Finlay . Grassland Theme .mp3-18db8192a72332cd716fa20b8365183f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

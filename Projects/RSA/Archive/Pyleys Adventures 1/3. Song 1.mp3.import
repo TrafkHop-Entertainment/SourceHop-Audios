@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bi70jo82jaulg"
+path="res://.godot/imported/3. Song 1.mp3-a4d848a75fa1be20c8c9b1232c73a2dd.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Pyleys Adventures 1/3. Song 1.mp3"
+dest_files=["res://.godot/imported/3. Song 1.mp3-a4d848a75fa1be20c8c9b1232c73a2dd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

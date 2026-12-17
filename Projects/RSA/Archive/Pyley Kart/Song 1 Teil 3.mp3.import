@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c423ttm1vhot4"
+path="res://.godot/imported/Song 1 Teil 3.mp3-4fca5d19da462440774b7236349f436a.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Pyley Kart/Song 1 Teil 3.mp3"
+dest_files=["res://.godot/imported/Song 1 Teil 3.mp3-4fca5d19da462440774b7236349f436a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

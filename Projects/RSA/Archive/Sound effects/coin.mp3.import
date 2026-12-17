@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dvywv3vxwyby4"
+path="res://.godot/imported/coin.mp3-4233e760922a70d4c0ef46365711d36f.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Sound effects/coin.mp3"
+dest_files=["res://.godot/imported/coin.mp3-4233e760922a70d4c0ef46365711d36f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

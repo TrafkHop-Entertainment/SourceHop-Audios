@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://deh54dnwnbigs"
+path="res://.godot/imported/Waiting.mp3-7392d41a966974b31c104d72016a8b56.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Sound effects/Waiting.mp3"
+dest_files=["res://.godot/imported/Waiting.mp3-7392d41a966974b31c104d72016a8b56.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cegqu4nsp6dem"
+path="res://.godot/imported/Gras 4.mp3-397019a9c95fa218c6850829460a4844.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Graß-Zupf Simulator/Gras 4.mp3"
+dest_files=["res://.godot/imported/Gras 4.mp3-397019a9c95fa218c6850829460a4844.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

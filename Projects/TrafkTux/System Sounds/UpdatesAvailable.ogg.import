@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d0esqm6kso7p6"
+path="res://.godot/imported/UpdatesAvailable.ogg-98e9e932bcab8495d8617a5443c10676.oggvorbisstr"
+
+[deps]
+
+source_file="res://Audios/Projects/TrafkTux/System Sounds/UpdatesAvailable.ogg"
+dest_files=["res://.godot/imported/UpdatesAvailable.ogg-98e9e932bcab8495d8617a5443c10676.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

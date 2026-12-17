@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://clkf3dukjtsg8"
+path="res://.godot/imported/Die Beginne von Pyley und Finlay . Final Boss Theme Teil 2 .mp3-a71eff3e726162122ca6b53cd02539cd.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Pyleys Adventures 1/Final Boss/Die Beginne von Pyley und Finlay . Final Boss Theme Teil 2 .mp3"
+dest_files=["res://.godot/imported/Die Beginne von Pyley und Finlay . Final Boss Theme Teil 2 .mp3-a71eff3e726162122ca6b53cd02539cd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

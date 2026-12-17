@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c2h3eick78tqv"
+path="res://.godot/imported/Song Idea Some Ending.ogg-ec4f87820c72652e63741c00e82ad2f1.oggvorbisstr"
+
+[deps]
+
+source_file="res://Audios/Ideas/Song Idea Some Ending.ogg"
+dest_files=["res://.godot/imported/Song Idea Some Ending.ogg-ec4f87820c72652e63741c00e82ad2f1.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,18 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cbran4mqjkksj"
+valid=false
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Pyley Kart/Pyley Kart _ The Funky Titlescreen.mp3"
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

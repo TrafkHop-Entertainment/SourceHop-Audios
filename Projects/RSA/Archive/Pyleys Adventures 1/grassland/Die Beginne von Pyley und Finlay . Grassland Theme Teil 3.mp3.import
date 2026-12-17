@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://db8k6ap1t0qjq"
+path="res://.godot/imported/Die Beginne von Pyley und Finlay . Grassland Theme Teil 3.mp3-9e6dfc747f16d65872e263227c45c555.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Pyleys Adventures 1/grassland/Die Beginne von Pyley und Finlay . Grassland Theme Teil 3.mp3"
+dest_files=["res://.godot/imported/Die Beginne von Pyley und Finlay . Grassland Theme Teil 3.mp3-9e6dfc747f16d65872e263227c45c555.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

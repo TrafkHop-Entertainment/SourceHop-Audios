@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://mphixmamb62j"
+path="res://.godot/imported/Song 1 Teil 1.mp3-8793044b0b1ad3883d67cc8099d42962.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Pyleys Adventures 1/Song 1 Teil 1.mp3"
+dest_files=["res://.godot/imported/Song 1 Teil 1.mp3-8793044b0b1ad3883d67cc8099d42962.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

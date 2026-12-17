@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c87ssmpjc2y83"
+path="res://.godot/imported/Die Beginne von Pyley und Finlay . 1. Boss Theme Teil 1.mp3-1f42cc49b980c2ebf749faabbcf2ba9d.mp3str"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/Pyleys Adventures 1/1. Boss/Die Beginne von Pyley und Finlay . 1. Boss Theme Teil 1.mp3"
+dest_files=["res://.godot/imported/Die Beginne von Pyley und Finlay . 1. Boss Theme Teil 1.mp3-1f42cc49b980c2ebf749faabbcf2ba9d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
