@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bsdtjrotctsk8"
+path="res://.godot/imported/Pin.wav-00210d6d21798ca4a65b290098dddce7.sample"
+
+[deps]
+
+source_file="res://Audios/Projects/TrafkTux/System Sounds/Pin.wav"
+dest_files=["res://.godot/imported/Pin.wav-00210d6d21798ca4a65b290098dddce7.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

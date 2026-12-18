@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bgaocidqsj4hg"
+path="res://.godot/imported/La Le Lu.wav-97b5800caef59b1a499b43104ab208ca.sample"
+
+[deps]
+
+source_file="res://Audios/Projects/RSA/Archive/PyleyandFilan_Legendofthe16RealmsAssetsundso.../Horror-Lied_Dimension(Kapitel)/Mond gefahr(immer anwesend)/La Le Lu.wav"
+dest_files=["res://.godot/imported/La Le Lu.wav-97b5800caef59b1a499b43104ab208ca.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
